@@ -1,8 +1,9 @@
 {
+  "releases": [],
   "update": null,
   "min": 0,
   "maintenance": {
-    "on": true,
+    "on": false,
     "msg": "üzgünüz şuanda bakımdayız"
   },
   "notice": {
