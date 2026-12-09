@@ -2,8 +2,8 @@
   "update": null,
   "min": 0,
   "maintenance": {
-    "on": false,
-    "msg": ""
+    "on": true,
+    "msg": "üzgünüz şuanda bakımdayız"
   },
   "notice": {
     "id": "",
