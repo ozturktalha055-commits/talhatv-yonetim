@@ -1,23 +1,6 @@
 {
-  "releases": [
-    {
-      "code": 3,
-      "name": "3.8",
-      "notes": "Top 10 listesi kaldırıldı",
-      "apk": "https://raw.githubusercontent.com/ozturktalha055-commits/talhatv-yonetim/main/apk/TalhaTV-3.apk",
-      "size": 5066038,
-      "date": "2026-12-09T10:30:55.147Z"
-    }
-  ],
-  "update": {
-    "code": 3,
-    "name": "3.8",
-    "notes": "Top 10 listesi kaldırıldı",
-    "apk": "https://raw.githubusercontent.com/ozturktalha055-commits/talhatv-yonetim/main/apk/TalhaTV-3.apk",
-    "size": 5066038,
-    "force": false,
-    "date": "2026-12-09T10:31:39.422Z"
-  },
+  "releases": [],
+  "update": null,
   "min": 0,
   "maintenance": {
     "on": false,
