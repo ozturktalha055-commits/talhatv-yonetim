@@ -2,7 +2,7 @@
   "update": null,
   "min": 0,
   "maintenance": {
-    "on": false,
+    "on": true,
     "msg": "üzgünüz şuanda bakımdayız"
   },
   "notice": {
