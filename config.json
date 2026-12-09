@@ -1,0 +1,15 @@
+{
+  "update": null,
+  "min": 0,
+  "maintenance": {
+    "on": false,
+    "msg": ""
+  },
+  "notice": {
+    "id": "",
+    "title": "",
+    "text": "",
+    "until": ""
+  },
+  "flags": {}
+}
