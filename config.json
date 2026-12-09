@@ -41,16 +41,25 @@
       "apk": "https://raw.githubusercontent.com/ozturktalha055-commits/talhatv-yonetim/main/apk/TalhaTV-8.apk",
       "size": 5066901,
       "date": "2026-12-09T21:11:50.395Z"
+    },
+    {
+      "sig": "16:0F:39:B0:B2:10:C6:4E:56:41:0F:15:AC:F8:E7:EA:F2:0A:4A:43:DA:83:31:55:AC:77:1A:44:3B:6C:A0:1C",
+      "code": 9,
+      "name": "4.5",
+      "notes": "",
+      "apk": "https://raw.githubusercontent.com/ozturktalha055-commits/talhatv-yonetim/main/apk/TalhaTV-9.apk",
+      "size": 5070759,
+      "date": "2026-12-09T21:36:51.360Z"
     }
   ],
   "update": {
-    "code": 8,
-    "name": "4.4",
-    "notes": "1",
-    "apk": "https://raw.githubusercontent.com/ozturktalha055-commits/talhatv-yonetim/main/apk/TalhaTV-8.apk",
-    "size": 5066901,
+    "code": 9,
+    "name": "4.5",
+    "notes": "",
+    "apk": "https://raw.githubusercontent.com/ozturktalha055-commits/talhatv-yonetim/main/apk/TalhaTV-9.apk",
+    "size": 5070759,
     "force": true,
-    "date": "2026-12-09T21:11:50.395Z"
+    "date": "2026-12-09T21:36:51.360Z"
   },
   "min": 0,
   "maintenance": {
